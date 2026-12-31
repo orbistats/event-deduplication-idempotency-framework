@@ -1,0 +1,18 @@
+{
+  "_notice": "SYNTHETIC EDUCATIONAL DATA. Shape follows the documented envelope; every value is invented.",
+  "ok": true,
+  "dataProvider": "Orbistats",
+  "total": 3,
+  "cursor": 9000000000003,
+  "messages": [
+    {"id": 9000000000001, "createdAt": "01.01.2030, 12:00:00", "data": {
+      "orbistatsId": "SYN-1", "sport": "Football", "name": "Alpha FC - Beta FC", "status": "SYNTHETIC",
+      "dataType": "Livescore", "lastUpdate": "01.01.2030, 12:00:00", "score": {"home": 0, "away": 0}}},
+    {"id": 9000000000003, "createdAt": "01.01.2030, 12:02:00", "data": {
+      "orbistatsId": "SYN-1", "sport": "Football", "name": "Alpha FC - Beta FC", "status": "SYNTHETIC",
+      "dataType": "Livescore", "lastUpdate": "01.01.2030, 12:02:00", "score": {"home": 2, "away": 0}}},
+    {"id": 9000000000002, "createdAt": "01.01.2030, 12:01:00", "data": {
+      "orbistatsId": "SYN-1", "sport": "Football", "name": "Alpha FC - Beta FC", "status": "SYNTHETIC",
+      "dataType": "Livescore", "lastUpdate": "01.01.2030, 12:01:00", "score": {"home": 1, "away": 0}}}
+  ]
+}

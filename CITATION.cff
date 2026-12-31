@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it.
+title: Event Deduplication & Idempotency Framework
+version: 1.0.0
+authors:
+  - name: Orbistats
+url: https://orbistats.com

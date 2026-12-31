@@ -1,0 +1,4 @@
+Repository name: event-deduplication-idempotency-framework
+Description: Dependency-free Python framework for event deduplication and idempotent processing of sports data feeds: inbox, leases, outbox, dead letters. Powered by Orbistats.
+Website: https://orbistats.com
+Topics: idempotency, deduplication, event-processing, inbox-pattern, outbox-pattern, exactly-once, distributed-systems, sqlite, python, sports-data, sports-api, live-scores, orbistats
